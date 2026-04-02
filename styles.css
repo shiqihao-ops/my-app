@@ -1,0 +1,104 @@
+:root {
+  --bg: #f6f9ff;
+  --card: #ffffff;
+  --text: #24324a;
+  --primary: #3663f5;
+  --secondary: #5f6f8f;
+  --ok: #1d9b66;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: linear-gradient(90deg, #ebf1ff, #f8fbff);
+  border-bottom: 1px solid #dfe7ff;
+}
+.topbar h1 { margin: 0; }
+.topbar p { margin: 4px 0 0; color: var(--secondary); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 14px;
+  padding: 18px;
+}
+.card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 8px 18px rgba(26, 69, 157, 0.07);
+}
+.hero { grid-column: 1/-1; }
+.badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.badge {
+  background: #edf2ff;
+  border: 1px solid #d6e1ff;
+  color: #3754b8;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+label { display: block; margin: 10px 0; font-size: 14px; }
+input, textarea, select {
+  width: 100%;
+  margin-top: 6px;
+  border: 1px solid #d6def3;
+  border-radius: 10px;
+  padding: 9px;
+  font-size: 14px;
+}
+.btn {
+  border: none;
+  background: var(--primary);
+  color: white;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-right: 8px;
+  margin-top: 8px;
+}
+.btn.secondary { background: #7686a3; }
+.result {
+  margin-top: 10px;
+  background: #f2f7ff;
+  border: 1px solid #d5e3ff;
+  border-radius: 10px;
+  padding: 10px;
+  min-height: 28px;
+}
+.list {
+  padding-left: 18px;
+  margin: 10px 0 0;
+}
+.chat {
+  min-height: 130px;
+  max-height: 210px;
+  overflow: auto;
+  border: 1px solid #dce5fb;
+  border-radius: 10px;
+  padding: 10px;
+  background: #f9fbff;
+}
+.chat-item { margin-bottom: 8px; }
+.chat-form { display: flex; gap: 8px; margin-top: 8px; }
+.chat-form input { flex: 1; margin-top: 0; }
+.pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.pricing > div {
+  border: 1px solid #dbe5ff;
+  border-radius: 10px;
+  padding: 10px;
+  background: #f9fbff;
+}
+footer {
+  text-align: center;
+  color: var(--secondary);
+  font-size: 13px;
+  padding: 10px 0 20px;
+}

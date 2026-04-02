@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>朝夕乐章 · 一老一小代际共融平台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>朝夕乐章</h1>
+        <p>一老一小艺术生活与代际共融服务平台（MVP）</p>
+      </div>
+      <button id="roleSwitchBtn" class="btn secondary">切换用户视图</button>
+    </header>
+
+    <main class="grid">
+      <section class="card hero">
+        <h2>欢迎，<span id="activeRoleName">长者用户</span></h2>
+        <p id="activeRoleHint"></p>
+        <div class="badge-row">
+          <span class="badge">OMO艺术学习</span>
+          <span class="badge">AI陪伴「小沐」</span>
+          <span class="badge">跨龄共创</span>
+          <span class="badge">社区活动</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>课程中心</h3>
+        <ul id="courseList" class="list"></ul>
+      </section>
+
+      <section class="card">
+        <h3>跨龄艺伴匹配</h3>
+        <p>根据兴趣与社区距离，为你推荐艺伴。</p>
+        <button id="matchBtn" class="btn">立即匹配</button>
+        <div id="matchResult" class="result"></div>
+      </section>
+
+      <section class="card">
+        <h3>活动报名</h3>
+        <form id="activityForm">
+          <label>选择活动
+            <select id="activitySelect"></select>
+          </label>
+          <label>联系人
+            <input id="contactInput" required placeholder="请输入联系人姓名" />
+          </label>
+          <button class="btn" type="submit">提交报名</button>
+        </form>
+        <div id="activityResult" class="result"></div>
+      </section>
+
+      <section class="card">
+        <h3>AI助手「小沐」</h3>
+        <div id="chatBox" class="chat"></div>
+        <form id="chatForm" class="chat-form">
+          <input id="chatInput" placeholder="比如：今天有什么适合我的课程？" required />
+          <button class="btn" type="submit">发送</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h3>成长系统</h3>
+        <p>双生艺树等级：<strong id="treeLevel">幼苗</strong></p>
+        <p>拾光豆：<strong id="points">0</strong></p>
+        <button id="learnBtn" class="btn">完成一次学习（+10）</button>
+        <button id="shareBtn" class="btn secondary">分享作品（+5）</button>
+      </section>
+
+      <section class="card">
+        <h3>作品展厅</h3>
+        <form id="workForm">
+          <label>作品名称
+            <input id="workTitle" required placeholder="如：春日福字" />
+          </label>
+          <label>作品说明
+            <textarea id="workDesc" required placeholder="描述你的作品故事"></textarea>
+          </label>
+          <button class="btn" type="submit">发布作品</button>
+        </form>
+        <ul id="workList" class="list"></ul>
+      </section>
+
+      <section class="card">
+        <h3>订阅套餐</h3>
+        <div class="pricing">
+          <div>
+            <h4>体验课</h4>
+            <p>¥9.9</p>
+            <button class="btn buy" data-plan="体验课">立即购买</button>
+          </div>
+          <div>
+            <h4>银发艺术价值包</h4>
+            <p>¥99/月</p>
+            <button class="btn buy" data-plan="银发艺术价值包">立即购买</button>
+          </div>
+          <div>
+            <h4>稚蕊成长包</h4>
+            <p>¥149/月</p>
+            <button class="btn buy" data-plan="稚蕊成长包">立即购买</button>
+          </div>
+        </div>
+        <div id="orderResult" class="result"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 朝夕乐章 · Demo 可直接用于路演与试运营演示</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
